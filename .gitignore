@@ -1,0 +1,28 @@
+# Environment variables and secrets
+.env
+.env.*
+
+# Python virtual environments
+.venv/
+.venv*/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# ChromaDB data
+.chroma/
+.chroma_test/
+
+# IDE settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
