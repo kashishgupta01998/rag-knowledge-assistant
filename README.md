@@ -2,6 +2,11 @@
 
 A Retrieval-Augmented Generation (RAG) application that allows users to upload PDF documents and ask natural-language questions about their content. The application retrieves relevant document chunks using semantic similarity and generates context-grounded answers using Google's Gemini API.
 
+## Live Demo
+
+[Try RAG Knowledge Assistant](https://rag-knowledge-assistant-gcayhlrgruywoyp3yhyfqb.streamlit.app/)
+
+
 ## Features
 
 - Upload and process multiple PDF documents.
@@ -59,7 +64,7 @@ rag-knowledge-assistant/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/kashishgupta01998/rag-knowledge-assistant.git
 cd rag-knowledge-assistant
 ```
 
@@ -107,6 +112,16 @@ Open the local URL provided by Streamlit in your browser.
 4. Enter a question about its contents.
 5. View the generated answer.
 6. Expand **View retrieved sources** to inspect the relevant chunks.
+
+## Deployment
+
+Deployed using Streamlit Community Cloud.
+
+- **Live Application:** https://rag-knowledge-assistant-gcayhlrgruywoyp3yhyfqb.streamlit.app/
+- **Entry Point:** streamlit_app.py
+- **Branch:** master
+
+The Gemini API key is securely configured through Streamlit Cloud Secrets.
 
 ## Current Limitations
 
