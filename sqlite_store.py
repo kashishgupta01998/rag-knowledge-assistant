@@ -1,8 +1,12 @@
 import sqlite3
 import json
 import numpy as np
+import os
 
 DB_PATH = "data/rag_knowledge.db"
+
+os.makedirs(os.path.dirname(DB_PATH), exist_ok=True)
+
 def get_connection():
     connection = sqlite3.connect(DB_PATH)
     return connection

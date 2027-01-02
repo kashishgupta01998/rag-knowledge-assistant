@@ -27,7 +27,12 @@ uploaded_files = st.file_uploader(
 
 load_dotenv()
 
-api_key = os.getenv("GEMINI_API_KEY")
+try:
+    api_key = st.secrets.get("GEMINI_API_KEY")
+except (KeyError, FileNotFoundError):
+    api_key = None
+
+api_key = api_key or os.getenv("GEMINI_API_KEY")
 
 if not api_key:
     st.error("GEMINI_API_KEY not found. Please check your .env file.")
